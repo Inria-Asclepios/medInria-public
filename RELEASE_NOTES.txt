@@ -12,6 +12,10 @@ MUSICardio 4.3:
 - Add VTK writer to export VTK without metadata.
 - Export non-metadata scenes from pipelines or EAM Export: avoid VTK overwriting creating security warnings on macOS.
 - Pipelines: fix changing the data windowing at start was sometimes not kept.
+- Histogram Analysis toolbox: the computation of the background value is now automatic.
+- End of pipelines: enhance GUI for an easier use of layers toolbox.
+- Pipelines: add widgets to name additional masks drawn in manual segmentation paint steps,
+    and fix a bug if the step was reset after a paint save.
 
 MUSICardio 4.2:
 - Removes FFMPEG to only keep OGV video export which is natively used by VTK.
