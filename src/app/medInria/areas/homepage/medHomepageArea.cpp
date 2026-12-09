@@ -135,14 +135,14 @@ medHomepageArea::medHomepageArea ( QWidget * parent ) : QWidget ( parent ), d ( 
         case 2:
         default:
         {
-            qssLogoName = ":MUSICardio_logo_dark.png";
+            qssLogoName = ":pixmaps/MSC_dark_full_nobackground-2026.png";
             qssWarningColor = "#FC875F";
             break;
         }
         case 3:
         case 4:
         {
-            qssLogoName = ":MUSICardio_logo_light.png";
+            qssLogoName = ":pixmaps/MSC_light_full_nobackground-2026.png";
             qssWarningColor = "#0010A8";
             break;
         }
