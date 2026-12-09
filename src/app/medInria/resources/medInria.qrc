@@ -167,11 +167,11 @@
 
         <file>../../../../LICENSE_MUSICardio.txt</file>
         <file>../../../../LICENSES_EXT.txt</file>
-        <file>MUSICardio-2023-lightfont-notext-darkback-margin10.png</file>
-        <file>MUSICardio-2023-darkfont-notext-whiteback-margin10.png</file>
-        <file>MUSICardio_logo_light.png</file>
+        <file>pixmaps/MSC_dark_full-2026.png</file>
+        <file>pixmaps/MSC_light_full-2026.png</file>
+        <file>pixmaps/MSC_dark_full_nobackground-2026.png</file>
+        <file>pixmaps/MSC_light_full_nobackground-2026.png</file>
         <file>MUSICardio_logo_small_light.png</file>
-        <file>MUSICardio_logo_dark.png</file>
         <file>MUSICardio_logo_small_dark.png</file>
         <file>icons/music-check.svg</file>
         <file>icons/music-cross.svg</file>
