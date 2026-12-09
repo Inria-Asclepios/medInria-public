@@ -61,17 +61,17 @@ medApplication::medApplication(int & argc, char**argv) :
         case 2:
         default:
         {
-            splashLogo.load(":MUSICardio-2023-lightfont-notext-darkback-margin10.png");
+            splashLogo.load(":pixmaps/MSC_dark_full-2026.png");
             break;
         }
         case 3:
         case 4:
         {
-            splashLogo.load(":MUSICardio-2023-darkfont-notext-whiteback-margin10.png");
+            splashLogo.load(":pixmaps/MSC_light_full-2026.png");
             break;
         }
     }
-    splashLogo = splashLogo.scaled(719, 87, Qt::KeepAspectRatio, Qt::SmoothTransformation);
+    splashLogo = splashLogo.scaled(998, 186, Qt::KeepAspectRatio, Qt::SmoothTransformation);
     d->splashScreen = new QSplashScreen(splashLogo,
                                         Qt::WindowStaysOnTopHint | Qt::X11BypassWindowManagerHint);
     d->splashScreen->setAttribute(Qt::WA_DeleteOnClose, true);
