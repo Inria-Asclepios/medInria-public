@@ -25,7 +25,7 @@ if (NOT USE_SYSTEM_${ep})
 ## Define repository where get the sources
 ## #############################################################################
 
-set(git_url https://git.code.sf.net/p/qwt/git)
+set(git_url ${GITHUB_PREFIX}uwerat/qwt.git)
 set(git_tag v6.3.0)
 
 ## #############################################################################
