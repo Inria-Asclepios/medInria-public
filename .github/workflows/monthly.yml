@@ -27,11 +27,18 @@ jobs:
       DOXYGEN: true
     secrets: inherit
 
-  build-linux-realtime:
+  build-linux-realtime-master:
     uses: ./.github/workflows/musicardio-linux.yml
     with:
       REAL_TIME: 'ON'
       BRANCH: ${{ inputs.BRANCH || 'master' }}
+    secrets: inherit
+
+  build-linux-realtime-dev:
+    uses: ./.github/workflows/musicardio-linux.yml
+    with:
+      REAL_TIME: 'ON'
+      BRANCH: ${{ inputs.BRANCH || 'dev' }}
     secrets: inherit
 
   build-macos:
